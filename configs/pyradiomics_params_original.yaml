@@ -1,0 +1,27 @@
+# TRACE and ADC use per-image Z-score normalization for the same cross-scanner
+# intensity treatment. ADC features describe relative contrast, not physical
+# diffusivity. No cohort-fitted normalization or holdout statistics are used.
+# PyRadiomics' fixed-width discretization and derived filter implementations
+# should be reported explicitly alongside the IBSI feature definitions.
+setting:
+  label: 1
+  force2D: false
+  resampledPixelSpacing: [1, 1, 1]
+  interpolator: sitkBSpline
+  preCrop: true
+  padDistance: 10
+  normalize: true
+  normalizeScale: 100
+  removeOutliers: 3
+  binWidth: 5
+  minimumROIDimensions: 3
+imageType:
+  Original: {}
+featureClass:
+  shape: []
+  firstorder: []
+  glcm: []
+  glrlm: []
+  glszm: []
+  ngtdm: []
+  gldm: []

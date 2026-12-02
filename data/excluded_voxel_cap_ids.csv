@@ -1,0 +1,8 @@
+participant_id,split_role,field_strength,scanner_model,projected_voxels_1mm
+sub-1409,train_cv_1.5T,1.5,Intera,28870101
+sub-1416,train_cv_1.5T,1.5,Ingenia Ambition X,24342440
+sub-1678,train_cv_1.5T,1.5,Ingenia Ambition X,27917538
+sub-322,train_cv_1.5T,1.5,Ingenia Ambition X,24750900
+sub-375,train_cv_1.5T,1.5,Ingenia Ambition X,29893920
+sub-579,train_cv_1.5T,1.5,Ingenia Ambition X,24472825
+sub-580,holdout_3.0T,3.0,Achieva,26608400

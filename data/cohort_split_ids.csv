@@ -1,0 +1,614 @@
+participant_id,split_role,field_strength,scanner_model
+sub-100,train_cv_1.5T,1.5,Achieva
+sub-1001,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1003,holdout_3.0T,3.0,Ingenia Elition X
+sub-1005,holdout_3.0T,3.0,Achieva
+sub-1010,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1011,holdout_3.0T,3.0,Achieva
+sub-1012,train_cv_1.5T,1.5,Intera
+sub-1013,train_cv_1.5T,1.5,Intera
+sub-1014,train_cv_1.5T,1.5,Achieva
+sub-1015,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1016,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1019,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1024,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1025,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1026,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1029,train_cv_1.5T,1.5,Achieva
+sub-1035,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1039,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1041,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1043,train_cv_1.5T,1.5,Achieva
+sub-1047,train_cv_1.5T,1.5,Achieva
+sub-1050,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1052,holdout_3.0T,3.0,Ingenia Elition X
+sub-1056,holdout_3.0T,3.0,Ingenia Elition X
+sub-1057,holdout_3.0T,3.0,Achieva
+sub-1067,holdout_3.0T,3.0,Ingenia Elition X
+sub-1068,holdout_3.0T,3.0,Achieva
+sub-1073,holdout_3.0T,3.0,Ingenia Elition X
+sub-1075,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1076,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1077,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-108,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1081,holdout_3.0T,3.0,Achieva
+sub-1083,train_cv_1.5T,1.5,Achieva
+sub-1084,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1086,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1087,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1092,train_cv_1.5T,1.5,Achieva
+sub-110,train_cv_1.5T,1.5,Intera
+sub-1100,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1102,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1104,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1107,holdout_3.0T,3.0,Achieva
+sub-1109,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-111,train_cv_1.5T,1.5,Achieva
+sub-1115,train_cv_1.5T,1.5,Achieva
+sub-1117,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1118,holdout_3.0T,3.0,Ingenia Elition X
+sub-1120,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1121,holdout_3.0T,3.0,Ingenia Elition X
+sub-1122,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1127,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1128,holdout_3.0T,3.0,Achieva
+sub-1129,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-113,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1130,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1131,train_cv_1.5T,1.5,Achieva
+sub-1136,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1137,train_cv_1.5T,1.5,Achieva
+sub-1140,holdout_3.0T,3.0,Ingenia Elition X
+sub-1144,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1147,train_cv_1.5T,1.5,Intera
+sub-1148,train_cv_1.5T,1.5,Achieva
+sub-1150,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1158,train_cv_1.5T,1.5,Intera
+sub-116,train_cv_1.5T,1.5,Achieva
+sub-1160,train_cv_1.5T,1.5,Achieva
+sub-1165,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1169,holdout_3.0T,3.0,Ingenia Elition X
+sub-1171,holdout_3.0T,3.0,Ingenia Elition X
+sub-1175,holdout_3.0T,3.0,Ingenia Elition X
+sub-118,train_cv_1.5T,1.5,Achieva
+sub-1181,train_cv_1.5T,1.5,Intera
+sub-1182,train_cv_1.5T,1.5,Achieva
+sub-1183,train_cv_1.5T,1.5,Achieva
+sub-1185,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1195,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1197,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1198,train_cv_1.5T,1.5,Intera
+sub-120,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1201,train_cv_1.5T,1.5,Achieva
+sub-1202,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1204,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1207,train_cv_1.5T,1.5,Achieva
+sub-1208,holdout_3.0T,3.0,Ingenia Elition X
+sub-1209,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1210,train_cv_1.5T,1.5,Achieva
+sub-1211,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1212,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1213,holdout_3.0T,3.0,Ingenia Elition X
+sub-1215,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1217,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1219,train_cv_1.5T,1.5,Achieva
+sub-122,train_cv_1.5T,1.5,Achieva
+sub-1220,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1224,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1225,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1226,holdout_3.0T,3.0,Ingenia Elition X
+sub-1228,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-123,holdout_3.0T,3.0,Achieva
+sub-1230,train_cv_1.5T,1.5,Achieva
+sub-1232,train_cv_1.5T,1.5,Achieva
+sub-1234,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1236,train_cv_1.5T,1.5,Achieva
+sub-1237,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1239,holdout_3.0T,3.0,Ingenia Elition X
+sub-124,holdout_3.0T,3.0,Achieva
+sub-1242,holdout_3.0T,3.0,Ingenia Elition X
+sub-1244,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1245,train_cv_1.5T,1.5,Achieva
+sub-1246,train_cv_1.5T,1.5,Achieva
+sub-1248,train_cv_1.5T,1.5,Achieva
+sub-1252,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1253,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1258,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1264,train_cv_1.5T,1.5,Intera
+sub-1268,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1269,holdout_3.0T,3.0,Achieva
+sub-1270,holdout_3.0T,3.0,Ingenia Elition X
+sub-1272,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1275,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1282,train_cv_1.5T,1.5,Achieva
+sub-1286,holdout_3.0T,3.0,Achieva
+sub-1289,train_cv_1.5T,1.5,Intera
+sub-1290,holdout_3.0T,3.0,Achieva
+sub-1291,train_cv_1.5T,1.5,Achieva
+sub-1292,train_cv_1.5T,1.5,Intera
+sub-1294,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1295,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1296,train_cv_1.5T,1.5,Achieva
+sub-1297,holdout_3.0T,3.0,Ingenia Elition X
+sub-13,train_cv_1.5T,1.5,Intera
+sub-1300,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1301,holdout_3.0T,3.0,Achieva
+sub-1302,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1304,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1305,train_cv_1.5T,1.5,Achieva
+sub-1309,train_cv_1.5T,1.5,Achieva
+sub-131,train_cv_1.5T,1.5,Achieva
+sub-1313,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1318,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1319,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-132,holdout_3.0T,3.0,Ingenia Elition X
+sub-1320,train_cv_1.5T,1.5,Achieva
+sub-1321,train_cv_1.5T,1.5,Achieva
+sub-1324,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1327,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1330,train_cv_1.5T,1.5,Achieva
+sub-1331,holdout_3.0T,3.0,Ingenia Elition X
+sub-1332,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1334,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1338,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1342,train_cv_1.5T,1.5,Intera
+sub-1346,holdout_3.0T,3.0,Ingenia Elition X
+sub-1347,holdout_3.0T,3.0,Ingenia Elition X
+sub-135,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1354,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1355,train_cv_1.5T,1.5,Achieva
+sub-1358,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-136,holdout_3.0T,3.0,Achieva
+sub-1362,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1364,train_cv_1.5T,1.5,Achieva
+sub-1366,holdout_3.0T,3.0,Achieva
+sub-1367,train_cv_1.5T,1.5,Achieva
+sub-137,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1370,train_cv_1.5T,1.5,Intera
+sub-1372,train_cv_1.5T,1.5,Intera
+sub-1375,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-138,train_cv_1.5T,1.5,Intera
+sub-1385,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1386,holdout_3.0T,3.0,Achieva
+sub-1388,train_cv_1.5T,1.5,Achieva
+sub-139,holdout_3.0T,3.0,Ingenia Elition X
+sub-1391,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1393,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1394,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1395,train_cv_1.5T,1.5,Achieva
+sub-1396,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1398,train_cv_1.5T,1.5,Achieva
+sub-140,train_cv_1.5T,1.5,Intera
+sub-1402,train_cv_1.5T,1.5,Achieva
+sub-1403,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1404,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1408,train_cv_1.5T,1.5,Achieva
+sub-141,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1410,holdout_3.0T,3.0,Achieva
+sub-1412,holdout_3.0T,3.0,Ingenia Elition X
+sub-1413,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1414,train_cv_1.5T,1.5,Achieva
+sub-1424,train_cv_1.5T,1.5,Intera
+sub-1426,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1429,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1430,train_cv_1.5T,1.5,Achieva
+sub-1432,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1433,holdout_3.0T,3.0,Achieva
+sub-1441,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1443,holdout_3.0T,3.0,Ingenia Elition X
+sub-1445,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1449,train_cv_1.5T,1.5,Achieva
+sub-1451,holdout_3.0T,3.0,Ingenia Elition X
+sub-1453,train_cv_1.5T,1.5,Intera
+sub-1455,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1457,holdout_3.0T,3.0,Ingenia Elition X
+sub-1461,train_cv_1.5T,1.5,Achieva
+sub-1466,train_cv_1.5T,1.5,Intera
+sub-1468,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-147,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1472,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1475,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1476,train_cv_1.5T,1.5,Achieva
+sub-1478,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1479,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-148,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1480,train_cv_1.5T,1.5,Achieva
+sub-1484,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1488,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1489,holdout_3.0T,3.0,Achieva
+sub-1501,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1506,holdout_3.0T,3.0,Achieva
+sub-1509,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1510,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1511,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1514,holdout_3.0T,3.0,Ingenia Elition X
+sub-1517,holdout_3.0T,3.0,Achieva
+sub-152,train_cv_1.5T,1.5,Achieva
+sub-1522,train_cv_1.5T,1.5,Achieva
+sub-1523,holdout_3.0T,3.0,Ingenia Elition X
+sub-1525,train_cv_1.5T,1.5,Intera
+sub-1526,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1528,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1535,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1545,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1548,train_cv_1.5T,1.5,Achieva
+sub-1554,train_cv_1.5T,1.5,Achieva
+sub-1555,holdout_3.0T,3.0,Ingenia Elition X
+sub-1556,holdout_3.0T,3.0,Achieva
+sub-1557,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1562,train_cv_1.5T,1.5,Achieva
+sub-1563,holdout_3.0T,3.0,Achieva
+sub-1566,holdout_3.0T,3.0,Ingenia Elition X
+sub-1567,holdout_3.0T,3.0,Ingenia Elition X
+sub-1568,holdout_3.0T,3.0,Ingenia Elition X
+sub-1571,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1574,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1577,train_cv_1.5T,1.5,Achieva
+sub-1578,holdout_3.0T,3.0,Ingenia Elition X
+sub-1581,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1583,train_cv_1.5T,1.5,Achieva
+sub-1586,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1592,holdout_3.0T,3.0,Ingenia Elition X
+sub-1595,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1597,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1598,holdout_3.0T,3.0,Ingenia Elition X
+sub-1604,train_cv_1.5T,1.5,Intera
+sub-1606,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1607,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1608,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1615,train_cv_1.5T,1.5,Achieva
+sub-1616,train_cv_1.5T,1.5,Achieva
+sub-1624,train_cv_1.5T,1.5,Intera
+sub-1625,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1629,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1630,train_cv_1.5T,1.5,Achieva
+sub-1631,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1632,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1634,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1637,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1642,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1643,holdout_3.0T,3.0,Ingenia Elition X
+sub-1646,holdout_3.0T,3.0,Achieva
+sub-1649,holdout_3.0T,3.0,Ingenia Elition X
+sub-1652,holdout_3.0T,3.0,Achieva
+sub-1653,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1655,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1656,train_cv_1.5T,1.5,Achieva
+sub-1660,holdout_3.0T,3.0,Ingenia Elition X
+sub-1662,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1665,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1666,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1667,train_cv_1.5T,1.5,Intera
+sub-1668,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1669,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1671,train_cv_1.5T,1.5,Achieva
+sub-1672,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1675,holdout_3.0T,3.0,Achieva
+sub-1676,holdout_3.0T,3.0,Achieva
+sub-1685,train_cv_1.5T,1.5,Achieva
+sub-169,holdout_3.0T,3.0,Ingenia Elition X
+sub-1698,train_cv_1.5T,1.5,Achieva
+sub-1699,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-17,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1700,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1701,holdout_3.0T,3.0,Achieva
+sub-1705,holdout_3.0T,3.0,Achieva
+sub-1706,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1714,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1721,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1723,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1725,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-1731,train_cv_1.5T,1.5,Achieva
+sub-1735,train_cv_1.5T,1.5,Achieva
+sub-1737,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-174,train_cv_1.5T,1.5,Intera
+sub-175,train_cv_1.5T,1.5,Intera
+sub-181,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-184,holdout_3.0T,3.0,Ingenia Elition X
+sub-188,train_cv_1.5T,1.5,Achieva
+sub-189,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-19,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-190,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-191,train_cv_1.5T,1.5,Intera
+sub-197,train_cv_1.5T,1.5,Achieva
+sub-198,holdout_3.0T,3.0,Achieva
+sub-203,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-206,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-214,train_cv_1.5T,1.5,Achieva
+sub-215,holdout_3.0T,3.0,Ingenia Elition X
+sub-216,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-220,holdout_3.0T,3.0,Ingenia Elition X
+sub-223,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-235,train_cv_1.5T,1.5,Achieva
+sub-244,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-245,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-247,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-249,train_cv_1.5T,1.5,Achieva
+sub-253,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-254,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-255,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-259,train_cv_1.5T,1.5,Achieva
+sub-26,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-261,holdout_3.0T,3.0,Achieva
+sub-262,holdout_3.0T,3.0,Ingenia Elition X
+sub-263,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-267,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-268,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-272,train_cv_1.5T,1.5,Intera
+sub-274,holdout_3.0T,3.0,Achieva
+sub-275,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-276,train_cv_1.5T,1.5,Achieva
+sub-277,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-280,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-281,train_cv_1.5T,1.5,Achieva
+sub-284,train_cv_1.5T,1.5,Achieva
+sub-287,holdout_3.0T,3.0,Ingenia Elition X
+sub-288,train_cv_1.5T,1.5,Achieva
+sub-289,holdout_3.0T,3.0,Ingenia Elition X
+sub-291,train_cv_1.5T,1.5,Achieva
+sub-294,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-295,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-299,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-3,train_cv_1.5T,1.5,Achieva
+sub-302,train_cv_1.5T,1.5,Achieva
+sub-303,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-315,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-316,train_cv_1.5T,1.5,Achieva
+sub-318,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-321,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-325,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-327,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-328,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-33,holdout_3.0T,3.0,Achieva
+sub-332,train_cv_1.5T,1.5,Achieva
+sub-335,holdout_3.0T,3.0,Achieva
+sub-338,holdout_3.0T,3.0,Ingenia Elition X
+sub-341,train_cv_1.5T,1.5,Achieva
+sub-343,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-349,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-358,holdout_3.0T,3.0,Ingenia Elition X
+sub-359,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-36,holdout_3.0T,3.0,Achieva
+sub-362,holdout_3.0T,3.0,Achieva
+sub-364,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-368,holdout_3.0T,3.0,Ingenia Elition X
+sub-373,train_cv_1.5T,1.5,Achieva
+sub-376,train_cv_1.5T,1.5,Achieva
+sub-379,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-382,train_cv_1.5T,1.5,Intera
+sub-385,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-386,holdout_3.0T,3.0,Achieva
+sub-390,holdout_3.0T,3.0,Ingenia Elition X
+sub-398,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-41,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-410,train_cv_1.5T,1.5,Achieva
+sub-416,train_cv_1.5T,1.5,Achieva
+sub-418,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-419,train_cv_1.5T,1.5,Achieva
+sub-42,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-422,holdout_3.0T,3.0,Achieva
+sub-425,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-426,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-43,holdout_3.0T,3.0,Ingenia Elition X
+sub-431,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-432,train_cv_1.5T,1.5,Intera
+sub-433,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-435,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-439,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-444,train_cv_1.5T,1.5,Intera
+sub-449,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-450,train_cv_1.5T,1.5,Achieva
+sub-452,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-456,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-457,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-458,train_cv_1.5T,1.5,Achieva
+sub-466,train_cv_1.5T,1.5,Achieva
+sub-467,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-468,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-470,holdout_3.0T,3.0,Achieva
+sub-472,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-473,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-477,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-479,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-480,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-481,holdout_3.0T,3.0,Ingenia Elition X
+sub-485,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-486,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-488,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-492,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-50,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-510,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-512,train_cv_1.5T,1.5,Achieva
+sub-514,holdout_3.0T,3.0,Ingenia Elition X
+sub-517,holdout_3.0T,3.0,Achieva
+sub-518,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-521,train_cv_1.5T,1.5,Achieva
+sub-522,holdout_3.0T,3.0,Achieva
+sub-523,holdout_3.0T,3.0,Achieva
+sub-525,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-529,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-531,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-532,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-534,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-541,train_cv_1.5T,1.5,Intera
+sub-542,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-543,train_cv_1.5T,1.5,Achieva
+sub-544,holdout_3.0T,3.0,Achieva
+sub-546,holdout_3.0T,3.0,Achieva
+sub-549,holdout_3.0T,3.0,Ingenia Elition X
+sub-556,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-557,holdout_3.0T,3.0,Achieva
+sub-562,holdout_3.0T,3.0,Achieva
+sub-566,train_cv_1.5T,1.5,Achieva
+sub-569,train_cv_1.5T,1.5,Achieva
+sub-572,train_cv_1.5T,1.5,Achieva
+sub-573,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-575,train_cv_1.5T,1.5,Intera
+sub-576,train_cv_1.5T,1.5,Intera
+sub-577,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-58,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-583,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-591,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-593,train_cv_1.5T,1.5,Achieva
+sub-597,train_cv_1.5T,1.5,Achieva
+sub-599,holdout_3.0T,3.0,Ingenia Elition X
+sub-614,holdout_3.0T,3.0,Achieva
+sub-616,holdout_3.0T,3.0,Ingenia Elition X
+sub-617,holdout_3.0T,3.0,Ingenia Elition X
+sub-618,holdout_3.0T,3.0,Ingenia Elition X
+sub-620,train_cv_1.5T,1.5,Intera
+sub-622,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-626,holdout_3.0T,3.0,Achieva
+sub-628,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-630,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-631,train_cv_1.5T,1.5,Achieva
+sub-632,holdout_3.0T,3.0,Ingenia Elition X
+sub-634,holdout_3.0T,3.0,Achieva
+sub-636,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-638,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-639,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-640,holdout_3.0T,3.0,Ingenia Elition X
+sub-643,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-649,holdout_3.0T,3.0,Achieva
+sub-650,holdout_3.0T,3.0,Achieva
+sub-651,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-652,holdout_3.0T,3.0,Ingenia Elition X
+sub-653,train_cv_1.5T,1.5,Achieva
+sub-654,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-655,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-656,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-659,train_cv_1.5T,1.5,Achieva
+sub-662,holdout_3.0T,3.0,Ingenia Elition X
+sub-663,holdout_3.0T,3.0,Achieva
+sub-67,holdout_3.0T,3.0,Ingenia Elition X
+sub-675,holdout_3.0T,3.0,Achieva
+sub-68,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-680,train_cv_1.5T,1.5,Achieva
+sub-685,holdout_3.0T,3.0,Achieva
+sub-69,train_cv_1.5T,1.5,Achieva
+sub-690,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-693,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-698,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-701,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-702,holdout_3.0T,3.0,Ingenia Elition X
+sub-703,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-705,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-708,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-717,holdout_3.0T,3.0,Ingenia Elition X
+sub-718,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-722,train_cv_1.5T,1.5,Achieva
+sub-724,holdout_3.0T,3.0,Achieva
+sub-725,train_cv_1.5T,1.5,Achieva
+sub-727,holdout_3.0T,3.0,Achieva
+sub-728,train_cv_1.5T,1.5,Intera
+sub-73,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-730,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-734,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-745,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-748,holdout_3.0T,3.0,Ingenia Elition X
+sub-749,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-75,train_cv_1.5T,1.5,Intera
+sub-750,holdout_3.0T,3.0,Ingenia Elition X
+sub-751,holdout_3.0T,3.0,Ingenia Elition X
+sub-754,train_cv_1.5T,1.5,Achieva
+sub-759,train_cv_1.5T,1.5,Achieva
+sub-760,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-761,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-762,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-763,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-77,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-772,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-775,holdout_3.0T,3.0,Ingenia Elition X
+sub-776,holdout_3.0T,3.0,Ingenia Elition X
+sub-777,train_cv_1.5T,1.5,Achieva
+sub-778,train_cv_1.5T,1.5,Achieva
+sub-779,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-780,train_cv_1.5T,1.5,Achieva
+sub-79,train_cv_1.5T,1.5,Intera
+sub-790,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-791,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-792,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-794,holdout_3.0T,3.0,Ingenia Elition X
+sub-796,holdout_3.0T,3.0,Ingenia Elition X
+sub-800,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-803,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-805,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-806,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-809,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-81,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-810,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-813,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-815,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-82,train_cv_1.5T,1.5,Intera
+sub-821,train_cv_1.5T,1.5,Achieva
+sub-822,train_cv_1.5T,1.5,Achieva
+sub-826,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-827,holdout_3.0T,3.0,Achieva
+sub-830,train_cv_1.5T,1.5,Intera
+sub-832,holdout_3.0T,3.0,Achieva
+sub-835,train_cv_1.5T,1.5,Achieva
+sub-84,holdout_3.0T,3.0,Ingenia Elition X
+sub-840,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-844,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-853,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-856,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-858,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-86,holdout_3.0T,3.0,Achieva
+sub-860,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-865,holdout_3.0T,3.0,Ingenia Elition X
+sub-866,train_cv_1.5T,1.5,Achieva
+sub-869,holdout_3.0T,3.0,Achieva
+sub-870,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-872,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-875,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-878,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-882,train_cv_1.5T,1.5,Intera
+sub-887,train_cv_1.5T,1.5,Achieva
+sub-889,train_cv_1.5T,1.5,Intera
+sub-892,holdout_3.0T,3.0,Achieva
+sub-894,train_cv_1.5T,1.5,Achieva
+sub-895,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-896,train_cv_1.5T,1.5,Achieva
+sub-898,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-9,holdout_3.0T,3.0,Ingenia Elition X
+sub-901,holdout_3.0T,3.0,Achieva
+sub-907,holdout_3.0T,3.0,Achieva
+sub-908,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-91,holdout_3.0T,3.0,Ingenia Elition X
+sub-913,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-915,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-919,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-921,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-924,holdout_3.0T,3.0,Ingenia Elition X
+sub-925,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-926,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-927,holdout_3.0T,3.0,Achieva
+sub-930,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-931,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-933,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-934,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-935,train_cv_1.5T,1.5,Achieva
+sub-94,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-943,holdout_3.0T,3.0,Achieva
+sub-944,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-945,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-946,holdout_3.0T,3.0,Achieva
+sub-947,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-948,holdout_3.0T,3.0,Achieva
+sub-95,train_cv_1.5T,1.5,Achieva
+sub-950,train_cv_1.5T,1.5,Intera
+sub-952,train_cv_1.5T,1.5,Achieva
+sub-957,train_cv_1.5T,1.5,Achieva
+sub-96,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-960,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-961,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-965,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-966,train_cv_1.5T,1.5,Achieva
+sub-97,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-972,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-982,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-988,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-989,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-993,train_cv_1.5T,1.5,Ingenia Ambition X
+sub-998,train_cv_1.5T,1.5,Achieva
+sub-999,train_cv_1.5T,1.5,Ingenia Ambition X
